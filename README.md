@@ -1,5 +1,5 @@
 > [!WARNING]
-> **This repository is archived.** I wrote this script in my first sysops job, and I keep it as a souvenir. I do not maintain it.
+> **This repository is archived. It was active from January to April 2019.** I wrote this script in my first sysops job, and I keep it as a souvenir. I do not maintain it.
 >
 > Today, other tools do this job much better:
 > - [eximstats and exigrep](https://www.exim.org/exim-html-current/doc/html/spec_html/ch-exim_utilities.html): log statistics and log search, included with Exim.

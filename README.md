@@ -1,3 +1,11 @@
+> [!WARNING]
+> **This repository is archived.** I wrote this script in my first sysops job, and I keep it as a souvenir. I do not maintain it.
+>
+> Today, other tools do this job much better:
+> - [eximstats and exigrep](https://www.exim.org/exim-html-current/doc/html/spec_html/ch-exim_utilities.html): log statistics and log search, included with Exim.
+> - [Rspamd](https://github.com/rspamd/rspamd): spam filter, with [rate limits](https://docs.rspamd.com/modules/ratelimit/) for senders.
+> - [Fail2Ban](https://github.com/fail2ban/fail2ban) and [CrowdSec](https://github.com/crowdsecurity/crowdsec): block IP addresses that attack mail accounts.
+
 # SpammersCheck
 Script to control spammers on your server with exim.
 In fact it's my first repo with kinda automation thing, so be patient and if you will find any bugs - push [Issue](https://github.com/403-html/spammers-check-exim/issues) or make [Pull requests](https://github.com/403-html/spammers-check-exim/pulls) to improve this script and you will be part of sweet [contributors](https://github.com/403-html/spammers-check-exim/graphs/contributors) team.
